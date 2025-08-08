@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+main .img1{
+    width: 300px;
+    width: 300px;
+}
+
+.container{
+    display: flex;
+    gap: 50px;
+    padding-top: 20px;
+    margin-bottom: 30px;
+}
+
+.cartcover{
+    background-color: azure;
+    border: 1px solid black;
+    padding: 10px;
+    margin: 10px;
+    width: 40%;
+    border-radius: 15px;
+}
+
+.cartcover:hover{
+    background-color: orangered;
+}
+
+.cartcover a{
+    color: black;
+    text-decoration: none;
+}
+
+main .img2{
+    width: 300px;
+    height: 300px;
+}
+
+.container2{
+    display: flex;
+    gap: 50px;
+    padding-top: 20px;
+    margin-bottom: 30px;
+}
+
+
+.container3{
+    display: flex;
+    gap: 50px;
+    padding-top: 20px;
+    margin-bottom: 30px;
+}
+
+h5{
+    font-size: larger;
+}
+
+h6{
+    color: gray;
+    font-size: medium;
+}
+
+h4{
+    font-size: 40px;
+    color: brown;
+}
+
+.img1{
+    border-radius: 15px;
+}
